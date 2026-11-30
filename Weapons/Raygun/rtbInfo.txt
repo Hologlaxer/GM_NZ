@@ -1,0 +1,5 @@
+id: 3770
+icon: electricity
+type: Weapons
+title: Raygun
+version: 2
